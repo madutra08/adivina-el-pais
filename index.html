@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿De qué país es este lugar?</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>🌍 ¿De qué país es este lugar?</h1>
+
+    <p id="puntaje">
+        Puntaje: 0
+    </p>
+
+    <img
+        id="imagenLugar"
+        src=""
+        alt="Lugar famoso"
+    >
+
+    <div id="opciones">
+
+        <button class="opcion" onclick="responder(0)"></button>
+
+        <button class="opcion" onclick="responder(1)"></button>
+
+        <button class="opcion" onclick="responder(2)"></button>
+
+        <button class="opcion" onclick="responder(3)"></button>
+
+    </div>
+
+    <p id="mensaje"></p>
+
+    <p id="datoCurioso"></p>
+
+    <button id="siguiente" onclick="siguientePregunta()">
+        Siguiente →
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

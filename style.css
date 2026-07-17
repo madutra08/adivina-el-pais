@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.contenedor{
+    background:white;
+    width:420px;
+    max-width:90%;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+h1{
+    margin-bottom:15px;
+    color:#333;
+}
+
+#puntaje{
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+#imagenLugar{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+#opciones{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.opcion{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#3498db;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.opcion:hover{
+    background:#217dbb;
+    transform:scale(1.03);
+}
+
+#mensaje{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+#datoCurioso{
+    margin-top:12px;
+    color:#444;
+    line-height:1.5;
+}
+
+#siguiente{
+    margin-top:20px;
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background:#2ecc71;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    display:none;
+}
+
+#siguiente:hover{
+    background:#27ae60;
+}
